@@ -1,0 +1,19 @@
+INCIDENT CONTAINMENT PLAN
+
+Incident: Suspicious SSH Login Attempts
+
+1. Identify the source IP.
+2. Investigate authentication failures.
+3. Check whether the username exists.
+4. Preserve security logs.
+5. Isolate the affected system if compromise
+   is confirmed and authorization is obtained.
+6. Restrict unauthorized SSH access.
+7. Notify the security team.
+
+Investigation Finding:
+Source IP ::1 belongs to localhost.
+
+Containment Status:
+Simulated response documented.
+No external attacker confirmed.

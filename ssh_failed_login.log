@@ -1,0 +1,9 @@
+2026-12-30T12:22:17+05:30 Apu systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+2026-12-30T12:22:18+05:30 Apu sshd[7306]: Server listening on 0.0.0.0 port 22.
+2026-12-30T12:22:18+05:30 Apu sshd[7306]: Server listening on :: port 22.
+2026-12-30T12:22:18+05:30 Apu systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+2026-12-30T12:23:24+05:30 Apu sshd-session[7518]: Invalid user fakeuser from ::1 port 54066
+2026-12-30T12:23:35+05:30 Apu sshd-session[7518]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-30T12:23:35+05:30 Apu sshd-session[7518]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=::1
+2026-12-30T12:23:37+05:30 Apu sshd-session[7518]: Failed password for invalid user fakeuser from ::1 port 54066 ssh2
+2026-12-30T12:23:47+05:30 Apu sshd-session[7518]: Connection closed by invalid user fakeuser ::1 port 54066 [preauth]
